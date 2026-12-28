@@ -36,6 +36,6 @@
   "dependencies": {
     "pg": "^8.23.1",
     "imapflow": "^2.2.1",
-    "nodemailer": "^10.0.13"
+    "nodemailer": "^11.1.0"
   }
 }
